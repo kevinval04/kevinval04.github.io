@@ -41,7 +41,7 @@
       <a href="https://www.linkedin.com/in/kevin-valencia04/">LinkedIn</a>
     </p>
   </div>
-  <span class="credit">Half Dome, Yosemite · photo by me</span>
+  <span class="credit">Photo of Half Dome by me</span>
 </header>
 
 <main>
@@ -49,7 +49,7 @@
     <img class="portrait" src="images/portrait-web.jpg" alt="Kevin Valencia">
     <div>
       <p>I am a Ph.D. student in Computer Science and Engineering at the <b>University of Michigan</b>, working with Dr. Lauren Gillespie in the <b>GAIEA Lab</b> and Dr. JJ Park in the <b>Park Lab</b>. I'm broadly interested in machine learning for Earth and ecological systems across scales, from individual plants and local extremes to global fields, and especially in the fine-scale structure and rare events that current models tend to smooth away. My work spans geospatial foundation models, field reconstruction from sparse observations, and physics-grounded modeling of extremes, though my previous work has also spanned multimodal learning for scientific data, satellite monitoring of marine ecosystems, and neuroimaging.</p>
-      <p>Before Michigan, I got my B.S. in Computer Science at <b>UCLA</b> and did research with <b>NASA JPL</b> and <b>Brookhaven National Laboratory</b>. I'm supported by the DOE CSGF, GEM, and Rackham Merit fellowships.</p>
+      <p>Before Michigan, I got my B.S. in Computer Science at <b>UCLA</b> and did research with <b>NASA JPL</b> and <b>Brookhaven National Laboratory</b>. I'm supported by the DOE CSGF, GEM, and Rackham Merit fellowships. Long term, I hope to build AI tools that scientists, conservationists, and decision-makers actually use to monitor ecosystems and prepare for extremes, so that this work does real good in the world.</p>
     </div>
   </section>
 
@@ -63,6 +63,18 @@
     </ul>
   </section>
 
+  <section id="projects">
+    <h2>Current projects</h2>
+    <div class="project">
+      <h3>Geospatial foundation models for ecological mapping</h3>
+      <p>Large geospatial foundation models are trained on huge amounts of satellite imagery, but it's not clear how much fine-grained ecological information they actually capture. Using expert field surveys and hierarchical vegetation classifications, I'm evaluating what these learned representations know about plant communities at different levels of detail, and where they fall short for real ecological mapping.</p>
+    </div>
+    <div class="project">
+      <h3>Physics-grounded generative modeling of extremes</h3>
+      <p>Generative weather and climate models tend to smooth out exactly the rare, high-impact events we most need to predict. I'm exploring generative models grounded in both physics and observations, which enforce physical constraints at inference time, learn from sparse observations, and downscale to high resolution, so that extremes are represented more accurately.</p>
+    </div>
+  </section>
+
   <section id="research">
     <h2>Research</h2>
     <ul class="papers">
@@ -71,7 +83,7 @@
         <div>
           <h3><a href="https://arxiv.org/abs/2511.02205">OmniField: Conditioned Neural Fields for Robust Multimodal Spatiotemporal Learning</a></h3>
           <p class="authors"><b>Kevin Valencia</b>, Thilina Balasooriya, Xihaier Luo, Shinjae Yoo, David Keetae Park</p>
-          <p class="venue">ICLR 2026 · <a href="https://arxiv.org/abs/2511.02205">paper</a> · <a href="https://github.com/kevinval04/OmniField">code</a></p>
+          <p class="venue">ICLR 2026<a href="https://arxiv.org/abs/2511.02205">paper</a><a href="https://github.com/kevinval04/OmniField">code</a></p>
           <p class="desc">A neural field that fuses sparse, irregular measurements from several modalities to reconstruct and forecast spatiotemporal fields, and stays robust under heavy sensor noise.</p>
         </div>
       </li>
@@ -80,7 +92,7 @@
         <div>
           <h3><a href="https://arxiv.org/abs/2603.04431">Uncertainty-Calibrated Spatiotemporal Field Diffusion with Sparse Supervision</a></h3>
           <p class="authors"><b>Kevin Valencia</b>, Xihaier Luo, Shinjae Yoo, David Keetae Park</p>
-          <p class="venue">Preprint 2026 · <a href="https://arxiv.org/abs/2603.04431">paper</a></p>
+          <p class="venue">Preprint 2026<a href="https://arxiv.org/abs/2603.04431">paper</a></p>
           <p class="desc">A diffusion model trained directly on sparse observations that reconstructs and forecasts full fields with calibrated uncertainty.</p>
         </div>
       </li>
@@ -144,7 +156,7 @@
 </div>
 
 <footer>
-  <span><a href="mailto:kevinva@umich.edu">kevinva@umich.edu</a> · Ann Arbor, MI</span>
+  <span><a href="mailto:kevinva@umich.edu">kevinva@umich.edu</a><span class="place">Ann Arbor, MI</span></span>
   <span>&copy; 2026 Kevin Valencia</span>
 </footer>
 

@@ -42,6 +42,10 @@ b{font-weight:600}
 .about p{color:var(--ink-soft);margin-bottom:16px}
 .about b{color:var(--ink)}
 
+.project{margin-bottom:22px}
+.project h3{font-family:var(--display);font-weight:500;font-size:19px;line-height:1.35}
+.project p{color:var(--ink-soft);margin-top:6px}
+
 .news{list-style:none}
 .news li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:4px 0;color:var(--ink-soft)}
 .news span{color:var(--ink-faint);font-size:16px;padding-top:1px}
@@ -58,6 +62,8 @@ b{font-weight:600}
 .authors{font-size:16px;color:var(--ink-soft);margin-top:6px}
 .authors b{color:var(--ink)}
 .venue{font-size:15.5px;color:var(--ink-faint);margin-top:2px}
+.venue a{margin-left:14px}
+.place{margin-left:18px}
 .desc{font-size:16px;color:var(--ink-soft);margin-top:8px}
 .sub{font-family:var(--display);font-weight:500;font-size:18px;margin:30px 0 10px}
 .workshop{list-style:none}
